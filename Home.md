@@ -13,6 +13,6 @@ To get started, explore the main sections of our wiki:
 
 [[Data Models](https://github.com/kingterentius/foodtribeOS/wiki/Data-Models)]: Dive into the structure of our database, including how we handle reviews, menu items, and user profiles.
 
-[The Discovery App]: Explore the features and functionality of our primary user-facing application.
+[[Discovery App](https://github.com/kingterentius/foodtribeOS/wiki/The-Discovery-App:-Core-Features)]: Explore the features and functionality of our primary user-facing application.
 
 [Ecosystem & Programs]: Discover the broader initiatives that make up the Food Tribe universe, such as #Radicall, our Accelerator program, and community events
