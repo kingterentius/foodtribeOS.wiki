@@ -9,7 +9,7 @@ Our mission is driven by four foundational pillars.
 Navigation
 To get started, explore the main sections of our wiki:
 
-[[Core Concepts](url)](https://github.com/kingterentius/foodtribeOS/wiki/Core-Concepts:-The-Four-Pillars)]: Learn about the four pillars that guide our mission: Supporting, Provisioning, Regulating, and Cultural.
+[[Core Concepts](https://github.com/kingterentius/foodtribeOS/wiki/Core-Concepts:-The-Four-Pillars)]: Learn about the four pillars that guide our mission: Supporting, Provisioning, Regulating, and Cultural.
 
 [Data Models]: Dive into the structure of our database, including how we handle reviews, menu items, and user profiles.
 
