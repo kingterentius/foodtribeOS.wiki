@@ -15,4 +15,4 @@ To get started, explore the main sections of our wiki:
 
 [[Discovery App](https://github.com/kingterentius/foodtribeOS/wiki/The-Discovery-App:-Core-Features)]: Explore the features and functionality of our primary user-facing application.
 
-[Ecosystem & Programs]: Discover the broader initiatives that make up the Food Tribe universe, such as #Radicall, our Accelerator program, and community events
+[[Ecosystem & Programs](https://github.com/kingterentius/foodtribeOS/wiki/The-Food-Tribe-Ecosystem-&-Programs)]: Discover the broader initiatives that make up the Food Tribe universe, such as #Radicall, our Accelerator program, and community events
