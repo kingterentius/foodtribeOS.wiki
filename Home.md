@@ -11,7 +11,7 @@ To get started, explore the main sections of our wiki:
 
 [[Core Concepts](https://github.com/kingterentius/foodtribeOS/wiki/Core-Concepts:-The-Four-Pillars)]: Learn about the four pillars that guide our mission: Supporting, Provisioning, Regulating, and Cultural.
 
-[Data Models]: Dive into the structure of our database, including how we handle reviews, menu items, and user profiles.
+[[Data Models](https://github.com/kingterentius/foodtribeOS/wiki/Data-Models)]: Dive into the structure of our database, including how we handle reviews, menu items, and user profiles.
 
 [The Discovery App]: Explore the features and functionality of our primary user-facing application.
 
