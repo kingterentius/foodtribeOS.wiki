@@ -1,9 +1,9 @@
 A well-structured database is the backbone of the Food Tribe OS. Our data models are designed to be flexible and comprehensive, capturing the rich, multi-faceted nature of the food world.
 
-The Review Model
+## The Review Model
 Our review system, TAPPP (Taste, Ambiance, Price, Portions, Presentation), is designed to be more than a simple star rating. It captures a narrative.
 
-Core Components:
+## Core Components:
 
 Review Creator: A link to the user profile that created the review.
 
@@ -13,7 +13,7 @@ TAPPP Score: A detailed breakdown of the rating across our five core metrics.
 
 Media: Photos and videos associated with the review.
 
-Review Categories:
+## Review Categories:
 
 Restaurant Reviews
 
@@ -28,7 +28,7 @@ CPG (Consumer Packaged Goods) Reviews
 Location-Based Menu Item Model
 This model is central to the "swipe-to-discover" feature in the Discovery App.
 
-Core Components:
+## Core Components:
 
 Item Details: Title, Image, and Price of the menu item.
 
@@ -40,7 +40,7 @@ Metadata: Any Food Tribe certifications or associations.
 
 Actionability: A link to the full menu or profile for more information.
 
-Profile Model
+## Profile Model
 Profiles represent the entities within our ecosystem.
 
 Profile Types:
